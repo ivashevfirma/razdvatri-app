@@ -1,0 +1,16 @@
+{
+  "source_main": "92b430a",
+  "public_base": "7a2c84d",
+  "personalized_profile_names_replaced": 3,
+  "portraits_removed_from_artifact": 3,
+  "candidate_values_retained": false,
+  "public_history_rewritten": false,
+  "new_build": "c4a0880a55",
+  "new_index_sha256": "414a7953f7aee8f1977758fdb460e0ea7532761160261f54ba6014f90d18e446",
+  "checked_live_http": 200,
+  "checked_live_sha256": "0b3b32c3910738fb18709fa8d5d13b356e8d0f054a6399f83b1f35a957015d70",
+  "live_matches_original_public_checkout": true,
+  "non_placeholder_contact_candidates_removed": 3,
+  "confirmed_personalized_profile_contact": true,
+  "cached_personal_profile_ignored": true
+}
