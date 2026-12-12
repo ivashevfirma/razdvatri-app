@@ -1,0 +1,21 @@
+{
+  "profiles": [
+    {
+      "fixture": 1,
+      "personal_names_absent": true,
+      "cached_profile_ignored": true
+    },
+    {
+      "fixture": 2,
+      "personal_names_absent": true,
+      "cached_profile_ignored": true
+    },
+    {
+      "fixture": 3,
+      "personal_names_absent": true,
+      "cached_profile_ignored": true
+    }
+  ],
+  "embedded_portraits_absent": true,
+  "published": false
+}
